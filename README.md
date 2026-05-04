@@ -12,10 +12,9 @@
 > to ECG.
 
 This repository contains the full reproducibility package for the paper
-above: the LaTeX source, compiled PDF, supplementary methods, the entire
+above: supplementary methods, the entire
 analysis pipeline as Python scripts, all per-patient JSON results, full
-execution logs, the seven pre-registration documents, and high-quality
-figures.
+execution logs.
 
 
 ## Disclaimer — not a medical device
