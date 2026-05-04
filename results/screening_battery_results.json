@@ -1,0 +1,64 @@
+{
+  "from_H1_H2": {
+    "H1_raw_CWT_var": {
+      "n": 36,
+      "wilcoxon_p": 0.461,
+      "cohens_d": 0.0,
+      "passes_pre_reg": false,
+      "comment": "raw EKG-CWT variance, AF vs SR within-subject"
+    },
+    "H2_QRS_cancelled_CWT_var": {
+      "n": 35,
+      "wilcoxon_p": 0.003,
+      "cohens_d": -0.602,
+      "passes_pre_reg": true,
+      "comment": "QRS-cancelled CWT variance, AF vs SR within-subject"
+    }
+  },
+  "screening_battery": {
+    "O4_multifractal": {
+      "n": 32,
+      "mean_delta": -0.4922,
+      "median_delta": -0.5,
+      "wilcoxon_p": 0.1496,
+      "cohens_d": -0.265,
+      "median_kappa_AF": 2.0,
+      "median_kappa_SR": 5.08,
+      "n_positive_direction": 11,
+      "passes_bonferroni": false
+    },
+    "O5_SampEn_sweep": {
+      "n": 24,
+      "mean_delta": 0.4375,
+      "median_delta": 0.0,
+      "wilcoxon_p": 0.0922,
+      "cohens_d": 0.356,
+      "median_kappa_AF": 3.35,
+      "median_kappa_SR": 1.96,
+      "n_positive_direction": 11,
+      "passes_bonferroni": false
+    },
+    "O13_MI_between_leads": {
+      "n": 35,
+      "mean_delta": -4.3238,
+      "median_delta": 0.0,
+      "wilcoxon_p": 0.044,
+      "cohens_d": -0.337,
+      "median_kappa_AF": 6.55,
+      "median_kappa_SR": 4.78,
+      "n_positive_direction": 4,
+      "passes_bonferroni": false
+    },
+    "O20_DC_depth": {
+      "n": 35,
+      "mean_delta": -0.3286,
+      "median_delta": -0.3333,
+      "wilcoxon_p": 0.0138,
+      "cohens_d": -0.425,
+      "median_kappa_AF": 1.79,
+      "median_kappa_SR": 2.09,
+      "n_positive_direction": 5,
+      "passes_bonferroni": false
+    }
+  }
+}

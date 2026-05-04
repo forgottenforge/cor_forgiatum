@@ -1,0 +1,116 @@
+Demonstrations: σ_c head-to-head with classical RR-irregularity, ltafdb n=84
+  00: AF=2 SR=1 burden=0.11 (13s)
+  01: AF=2 SR=1 burden=0.30 (10s)
+  03: AF=3 SR=2 burden=0.05 (13s)
+  05: EXCL (no_eligible_episodes)
+  06: AF=3 SR=3 burden=0.03 (13s)
+  07: AF=3 SR=3 burden=0.10 (14s)
+  08: EXCL (no_eligible_episodes)
+  10: AF=1 SR=3 burden=0.38 (10s)
+  100: AF=2 SR=2 burden=0.08 (12s)
+  101: AF=3 SR=2 burden=0.14 (13s)
+  102: AF=1 SR=2 burden=0.04 (10s)
+  103: EXCL (no_eligible_episodes)
+  104: AF=2 SR=3 burden=0.02 (11s)
+  105: AF=1 SR=2 burden=0.04 (10s)
+  11: EXCL (no_eligible_episodes)
+  110: AF=2 SR=3 burden=0.05 (13s)
+  111: AF=3 SR=3 burden=0.31 (13s)
+  112: AF=2 SR=3 burden=0.45 (13s)
+  113: AF=1 SR=3 burden=0.01 (10s)
+  114: AF=1 SR=3 burden=0.01 (10s)
+  115: AF=3 SR=3 burden=0.56 (14s)
+  116: AF=1 SR=3 burden=0.02 (10s)
+  117: AF=3 SR=1 burden=0.09 (10s)
+  118: AF=1 SR=3 burden=0.17 (10s)
+  119: AF=3 SR=3 burden=0.09 (13s)
+  12: EXCL (no_eligible_episodes)
+  120: EXCL (no_eligible_episodes)
+  121: AF=1 SR=3 burden=0.16 (13s)
+  122: AF=2 SR=1 burden=0.14 (11s)
+  13: EXCL (no_eligible_episodes)
+  15: EXCL (no_eligible_episodes)
+  16: EXCL (no_eligible_episodes)
+  17: EXCL (no_eligible_episodes)
+  18: EXCL (no_eligible_episodes)
+  19: EXCL (no_eligible_episodes)
+  20: EXCL (no_eligible_episodes)
+  200: EXCL (no_eligible_episodes)
+  201: EXCL (no_eligible_episodes)
+  202: EXCL (no_eligible_episodes)
+  203: EXCL (no_eligible_episodes)
+  204: EXCL (no_eligible_episodes)
+  205: EXCL (no_eligible_episodes)
+  206: EXCL (no_eligible_episodes)
+  207: EXCL (no_eligible_episodes)
+  208: EXCL (no_eligible_episodes)
+  21: EXCL (no_eligible_episodes)
+  22: EXCL (no_eligible_episodes)
+  23: AF=3 SR=3 burden=0.23 (13s)
+  24: EXCL (no_eligible_episodes)
+  25: EXCL (no_eligible_episodes)
+  26: AF=3 SR=2 burden=0.90 (11s)
+  28: AF=3 SR=3 burden=0.22 (14s)
+  30: EXCL (no_eligible_episodes)
+  32: EXCL (no_eligible_episodes)
+  33: EXCL (no_eligible_episodes)
+  34: EXCL (no_eligible_episodes)
+  35: AF=2 SR=3 burden=0.02 (12s)
+  37: EXCL (no_eligible_episodes)
+  38: AF=1 SR=3 burden=0.02 (11s)
+  39: AF=3 SR=2 burden=0.82 (12s)
+  42: AF=3 SR=2 burden=0.27 (12s)
+  43: EXCL (no_eligible_episodes)
+  44: EXCL (no_eligible_episodes)
+  45: AF=2 SR=1 burden=0.10 (13s)
+  47: EXCL (no_eligible_episodes)
+  48: EXCL (no_eligible_episodes)
+  49: EXCL (no_eligible_episodes)
+  51: AF=2 SR=2 burden=0.03 (11s)
+  53: EXCL (no_eligible_episodes)
+  54: EXCL (no_eligible_episodes)
+  55: AF=2 SR=3 burden=0.16 (12s)
+  56: AF=1 SR=0 burden=0.36 (10s)
+  58: AF=2 SR=1 burden=0.26 (11s)
+  60: EXCL (no_eligible_episodes)
+  62: EXCL (no_eligible_episodes)
+  64: EXCL (no_eligible_episodes)
+  65: EXCL (no_eligible_episodes)
+  68: EXCL (no_eligible_episodes)
+  69: EXCL (no_eligible_episodes)
+  70: EXCL (no_eligible_episodes)
+  71: EXCL (no_eligible_episodes)
+  72: AF=3 SR=2 burden=0.72 (12s)
+  74: EXCL (no_eligible_episodes)
+  75: EXCL (no_eligible_episodes)
+
+36 valid subjects (570s total)
+Total segments: 159
+
+======================================================================
+DEMO A: head-to-head AUC (segment-level AF vs SR classification)
+======================================================================
+  σ_c (sign-flipped) AUC: 0.6786
+  RMSSD               AUC: 0.6780
+  pNN50               AUC: 0.9439
+  RR-Entropy          AUC: 0.9418
+
+======================================================================
+DEMO B: combined σ_c + RMSSD logistic regression (vs each alone)
+======================================================================
+  σ_c only           CV-AUC (5-fold patient-grouped): 0.6835 ± 0.0637
+  RMSSD only         CV-AUC: 0.6742 ± 0.1332
+  Combined σ_c+RMSSD CV-AUC: 0.6929 ± 0.0981
+
+======================================================================
+DEMO C: within-AF σ_c heterogeneity and AF-burden phenotyping
+======================================================================
+  Within-AF segments: n=76
+  σ_c-AF distribution: min=0.044s, max=0.732s, median=0.336s, IQR=[0.246, 0.653]
+  Spearman ρ(σ_c-AF, AF-burden) = -0.041, p=0.723
+  Spearman ρ(σ_c-AF, RMSSD-AF) = -0.131, p=0.259  (orthogonal information check)
+  Paroxysmal (burden<0.3): n=55, mean σ_c=0.415s, SD=0.211
+  Persistent (burden>0.7): n=9, mean σ_c=0.442s, SD=0.265
+  MWU (paroxysmal vs persistent σ_c-AF): U=234, p=0.7996, Cohen's d=-0.121
+
+Gespeichert: /home/ffai/code/papers/sigmac_ecg_wavelet/resultate/demonstrations_results.json, total: 570s

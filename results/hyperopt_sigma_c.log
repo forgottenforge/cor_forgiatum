@@ -1,0 +1,54 @@
+Phase 2: Hyperparameter sweep for σ_c (AFL vs SR)
+Configs: ['C1_H2_baseline', 'C2_F_wave_focused', 'C3_F_wave_no_cancel', 'C4_Mid_range', 'C5_Morl', 'C6_Cmor2_wider']
+Loaded 1300 segments
+Records: 130
+  progress: 3/130 records  (0.02/s, ETA 7200s)
+  progress: 5/130 records  (0.02/s, ETA 5975s)
+  progress: 7/130 records  (0.02/s, ETA 5128s)
+  progress: 10/130 records  (0.03/s, ETA 3874s)
+  progress: 11/130 records  (0.03/s, ETA 3970s)
+  progress: 13/130 records  (0.03/s, ETA 3694s)
+  progress: 15/130 records  (0.03/s, ETA 3378s)
+  progress: 17/130 records  (0.03/s, ETA 3733s)
+  progress: 30/130 records  (0.05/s, ETA 1982s)
+  progress: 38/130 records  (0.05/s, ETA 1783s)
+  progress: 39/130 records  (0.05/s, ETA 1893s)
+  progress: 43/130 records  (0.05/s, ETA 1708s)
+  progress: 45/130 records  (0.05/s, ETA 1652s)
+  progress: 47/130 records  (0.05/s, ETA 1649s)
+  progress: 49/130 records  (0.05/s, ETA 1646s)
+  progress: 50/130 records  (0.04/s, ETA 1852s)
+  progress: 52/130 records  (0.04/s, ETA 1810s)
+  progress: 55/130 records  (0.04/s, ETA 1738s)
+  progress: 57/130 records  (0.04/s, ETA 1682s)
+  progress: 66/130 records  (0.05/s, ETA 1318s)
+  progress: 71/130 records  (0.05/s, ETA 1174s)
+  progress: 79/130 records  (0.05/s, ETA 948s)
+  progress: 82/130 records  (0.05/s, ETA 965s)
+  progress: 87/130 records  (0.05/s, ETA 840s)
+  progress: 88/130 records  (0.05/s, ETA 849s)
+  progress: 95/130 records  (0.05/s, ETA 667s)
+  progress: 99/130 records  (0.05/s, ETA 585s)
+  progress: 110/130 records  (0.06/s, ETA 345s)
+  progress: 127/130 records  (0.07/s, ETA 46s)
+  progress: 129/130 records  (0.06/s, ETA 16s)
+  progress: 130/130 records  (0.06/s, ETA 0s)
+
+Done in 2106s. Got σ_c for 1300 segments
+Matched: 1300 of 1300 segments
+
+================================================================================
+AFL vs SR AUC per config (all DBs pooled)
+================================================================================
+AFL n=61, SR n=518
+  C1_H2_baseline            pooled AUC=0.703  (afdb=0.711, mitdb=0.514)  n_AFL=[61 pooled, 56 afdb, 5 mitdb]
+  C2_F_wave_focused         pooled AUC=0.506  (afdb=0.571, mitdb=0.871)  n_AFL=[61 pooled, 56 afdb, 5 mitdb]
+  C3_F_wave_no_cancel       pooled AUC=0.553  (afdb=0.591, mitdb=0.814)  n_AFL=[61 pooled, 56 afdb, 5 mitdb]
+  C4_Mid_range              pooled AUC=0.539  (afdb=0.548, mitdb=0.514)  n_AFL=[61 pooled, 56 afdb, 5 mitdb]
+  C5_Morl                   pooled AUC=0.717  (afdb=0.723, mitdb=0.657)  n_AFL=[61 pooled, 56 afdb, 5 mitdb]
+  C6_Cmor2_wider            pooled AUC=0.715  (afdb=0.728, mitdb=0.514)  n_AFL=[61 pooled, 56 afdb, 5 mitdb]
+
+Best by afdb (optimization set): C6_Cmor2_wider  afdb AUC=0.728, mitdb AUC=0.514
+
+Gespeichert: /home/ffai/code/papers/sigmac_ecg_wavelet/resultate/hyperopt_sigma_c.json
+Gespeichert: /home/ffai/code/papers/sigmac_ecg_wavelet/resultate/hyperopt_sigma_c_segments.json

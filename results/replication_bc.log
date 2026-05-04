@@ -1,0 +1,25 @@
+B+C: mitdb-Replikation (O5, O11, O13, O20) + neue Morphologie
+
+AF-Records: ['201', '203', '210', '217', '219', '221', '222']
+
+  201: O5(--) O11(--) O13(Δ=+0.000,κ_AF=4.0) O20(Δ=-0.333,κ_AF=4.2) (35s)
+  203: EXCL (AF=5 SR=0)
+  210: EXCL (AF=5 SR=0)
+  217: EXCL (AF=1 SR=0)
+  219: O5(--) O11(--) O13(Δ=+0.000,κ_AF=5.1) O20(Δ=+0.250,κ_AF=1.3) (50s)
+  221: EXCL (AF=5 SR=0)
+  222: EXCL (AF=0 SR=3)
+
+==========================================================================================
+REPLIKATIONS-STATISTIK (mitdb, n=7 records)
+==========================================================================================
+
+O5: insufficient n (0)
+
+O11: insufficient n (0)
+
+O13: insufficient n (2)
+
+O20: insufficient n (2)
+
+Gespeichert: /home/ffai/code/papers/sigmac_ecg_wavelet/resultate/replication_bc_results.json, total: 98s

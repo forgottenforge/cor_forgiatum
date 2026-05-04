@@ -1,0 +1,41 @@
+Stage 2 + 3 perfekt rerun: Wavelet P-detection + σ_dyn-v3 fixed
+======================================================================
+
+ltafdb processing for H_PR1 v2 (within-subject AF vs SR) ...
+  ltafdb progress: 7/84  (31s)
+  ltafdb progress: 16/84  (66s)
+  ltafdb progress: 31/84  (97s)
+  ltafdb progress: 55/84  (128s)
+  ltafdb progress: 69/84  (161s)
+  ltafdb valid: 32/84
+
+======================================================================
+H_PR1 v2: within-subject AF vs SR with WAVELET P-detection (ltafdb)
+======================================================================
+Metric                              n    mean Δ        d    Wilcoxon p         Dir
+------------------------------------------------------------------------------------------
+  σ_c-PR (wavelet P-detect) [NEW]    32    +5.167   +0.147        0.6565  12/32
+  PR-mean (wavelet)                  32   +14.140   +0.656     0.0001819  3/32
+  PR-std (wavelet)                   32   +27.575   +1.057     1.485e-05  29/32
+  σ_dyn-v3 (fixed ref) [NEW]         32    -0.063   -1.153     2.082e-07  27/32
+  D-v3 (fixed ref)                   32    -0.063   -1.199     1.178e-07  28/32
+  γ-v3 (fixed ref)                   32    +0.002   +0.062        0.3038  14/32
+  mean d-v3 to (800,800)             32   -83.921   -0.024       0.05697  25/32
+
+afpdb processing for H_PR2 v2 (within-subject p_end vs pc) ...
+  afpdb p paired valid: 36/50
+  afpdb nc valid: 29/50
+
+======================================================================
+H_PR2 v2 within-subject: p_end vs pc with wavelet-P + σ_dyn-v3
+======================================================================
+Metric                              n    mean Δ        d    Wilcoxon p         Dir
+------------------------------------------------------------------------------------------
+  σ_c-PR (wavelet P) [NEW]           33   -11.152   -0.311        0.0771  9/33
+  PR-mean (wavelet)                  36    -1.443   -0.291       0.02227  16/36
+  PR-std (wavelet)                   36    -7.163   -0.553      0.004676  8/36
+  σ_dyn-v3 (fixed ref) [NEW]         36    +0.017   +0.290        0.1528  18/36
+  D-v3 (fixed ref)                   36    +0.020   +0.321        0.1126  16/36
+  mean d-v3                          36  -460.013   -0.147        0.0708  12/36
+
+Gespeichert: /home/ffai/code/papers/sigmac_ecg_wavelet/resultate/perfekt_rerun.json

@@ -1,0 +1,123 @@
+H3': within-subject p vs pc (last 5 min main vs control 5 min) on QRS-cancelled wavelet
+Periods: 0.008-1.000s, n=32
+
+=== p-Patienten (pre-AF) ===
+  p01: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=27.7 κ_c=21.5  (11s)
+  p02: σ_c-main(end)=0.0519s σ_c-ctrl=0.5363s Δ=-0.4845s κ_m=6.5 κ_c=5.1  (11s)
+  p03: SKIP None
+  p04: SKIP None
+  p05: σ_c-main(end)=0.5363s σ_c-ctrl=0.3361s Δ=+0.2002s κ_m=9.8 κ_c=7.7  (11s)
+  p06: σ_c-main(end)=0.2462s σ_c-ctrl=0.5363s Δ=-0.2902s κ_m=7.2 κ_c=23.2  (10s)
+  p07: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=14.8 κ_c=23.7  (10s)
+  p08: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=32.7 κ_c=11.8  (11s)
+  p09: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=11509.3 κ_c=1489.2  (12s)
+  p10: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=84.0 κ_c=22.4  (11s)
+  p11: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=29.0 κ_c=14.5  (10s)
+  p12: σ_c-main(end)=0.3928s σ_c-ctrl=0.3361s Δ=+0.0566s κ_m=20.5 κ_c=60.5  (11s)
+  p13: SKIP None
+  p14: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=943.1 κ_c=167.0  (12s)
+  p15: σ_c-main(end)=0.2462s σ_c-ctrl=0.2876s Δ=-0.0415s κ_m=35.3 κ_c=18.2  (12s)
+  p16: σ_c-main(end)=0.2462s σ_c-ctrl=0.2462s Δ=+0.0000s κ_m=10.7 κ_c=15.8  (11s)
+  p17: σ_c-main(end)=0.7323s σ_c-ctrl=0.5363s Δ=+0.1960s κ_m=20.3 κ_c=3487.8  (14s)
+  p18: SKIP None
+  p19: SKIP None
+  p20: σ_c-main(end)=0.6267s σ_c-ctrl=0.7323s Δ=-0.1056s κ_m=2102.4 κ_c=310.2  (11s)
+  p21: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=7.7 κ_c=9.0  (13s)
+  p22: σ_c-main(end)=0.7323s σ_c-ctrl=0.1320s Δ=+0.6003s κ_m=17.8 κ_c=4.5  (15s)
+  p23: SKIP None
+  p24: SKIP None
+  p25: SKIP None
+  p26: SKIP None
+  p27: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=262.9 κ_c=7460.0  (11s)
+  p28: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=1737.1 κ_c=756.3  (12s)
+  p29: σ_c-main(end)=0.7323s σ_c-ctrl=0.3928s Δ=+0.3396s κ_m=42.2 κ_c=113.6  (12s)
+  p30: σ_c-main(end)=0.4590s σ_c-ctrl=0.4590s Δ=+0.0000s κ_m=87.5 κ_c=159.1  (13s)
+  p31: σ_c-main(end)=0.2462s σ_c-ctrl=0.4590s Δ=-0.2128s κ_m=116.8 κ_c=7.5  (11s)
+  p32: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=2811.4 κ_c=304.1  (14s)
+  p33: SKIP None
+  p34: σ_c-main(end)=0.5363s σ_c-ctrl=0.7323s Δ=-0.1960s κ_m=50.5 κ_c=23.8  (12s)
+  p35: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=105.3 κ_c=143.0  (10s)
+  p36: σ_c-main(end)=0.7323s σ_c-ctrl=0.1130s Δ=+0.6194s κ_m=28.8 κ_c=24.1  (11s)
+  p37: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=27.7 κ_c=21.5  (10s)
+  p38: σ_c-main(end)=0.0519s σ_c-ctrl=0.5363s Δ=-0.4845s κ_m=7.5 κ_c=5.1  (11s)
+  p39: σ_c-main(end)=0.2876s σ_c-ctrl=0.7323s Δ=-0.4447s κ_m=13.3 κ_c=9.1  (11s)
+  p40: σ_c-main(end)=0.7323s σ_c-ctrl=0.6267s Δ=+0.1056s κ_m=119.1 κ_c=4.7  (11s)
+  p41: SKIP None
+  p42: SKIP None
+  p43: SKIP None
+  p44: SKIP None
+  p45: SKIP None
+  p46: SKIP None
+  p47: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=9.4 κ_c=57.5  (12s)
+  p48: σ_c-main(end)=0.2876s σ_c-ctrl=0.6267s Δ=-0.3391s κ_m=53.1 κ_c=22.6  (11s)
+  p49: σ_c-main(end)=0.0444s σ_c-ctrl=0.7323s Δ=-0.6880s κ_m=4.4 κ_c=8.5  (10s)
+  p50: σ_c-main(end)=0.7323s σ_c-ctrl=0.2462s Δ=+0.4862s κ_m=17.4 κ_c=3.7  (11s)
+
+=== n-Patienten (no-AF, also paired) ===
+  n01: SKIP None
+  n02: SKIP None
+  n03: SKIP None
+  n04: SKIP None
+  n05: SKIP None
+  n06: SKIP None
+  n07: SKIP None
+  n08: SKIP None
+  n09: SKIP None
+  n10: SKIP None
+  n11: SKIP None
+  n12: SKIP None
+  n13: SKIP None
+  n14: SKIP None
+  n15: SKIP None
+  n16: SKIP None
+  n17: SKIP None
+  n18: SKIP None
+  n19: SKIP None
+  n20: SKIP None
+  n21: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=693.3 κ_c=66.8  (12s)
+  n22: SKIP None
+  n23: SKIP None
+  n24: SKIP None
+  n25: σ_c-main(end)=0.6267s σ_c-ctrl=0.0444s Δ=+0.5823s κ_m=19.4 κ_c=6.7  (12s)
+  n26: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=29.6 κ_c=107.5  (10s)
+  n27: SKIP None
+  n28: SKIP None
+  n29: σ_c-main(end)=0.6267s σ_c-ctrl=0.7323s Δ=-0.1056s κ_m=36.2 κ_c=48.2  (12s)
+  n30: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=96.3 κ_c=66.9  (14s)
+  n31: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=10.1 κ_c=19.9  (13s)
+  n32: σ_c-main(end)=0.4590s σ_c-ctrl=0.7323s Δ=-0.2734s κ_m=19.5 κ_c=27.6  (11s)
+  n33: σ_c-main(end)=0.5363s σ_c-ctrl=0.5363s Δ=+0.0000s κ_m=21.9 κ_c=11.2  (12s)
+  n34: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=23.8 κ_c=55.8  (11s)
+  n35: σ_c-main(end)=0.7323s σ_c-ctrl=0.6267s Δ=+0.1056s κ_m=60.1 κ_c=29.6  (11s)
+  n36: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=14.5 κ_c=23.0  (15s)
+  n37: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=149.0 κ_c=85.0  (11s)
+  n38: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=98.6 κ_c=117.3  (11s)
+  n39: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=45.1 κ_c=12.5  (13s)
+  n40: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=65.9 κ_c=263.9  (10s)
+  n41: σ_c-main(end)=0.7323s σ_c-ctrl=0.0519s Δ=+0.6805s κ_m=47.4 κ_c=14.0  (11s)
+  n42: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=381.2 κ_c=381.4  (10s)
+  n43: SKIP None
+  n44: SKIP None
+  n45: σ_c-main(end)=0.7323s σ_c-ctrl=0.7323s Δ=+0.0000s κ_m=10.0 κ_c=5.6  (10s)
+  n46: SKIP None
+  n47: σ_c-main(end)=0.3928s σ_c-ctrl=0.3928s Δ=+0.0000s κ_m=9.1 κ_c=13.9  (10s)
+  n48: σ_c-main(end)=0.5363s σ_c-ctrl=0.6267s Δ=-0.0904s κ_m=150.0 κ_c=104.9  (11s)
+  n49: σ_c-main(end)=0.4590s σ_c-ctrl=0.3928s Δ=+0.0662s κ_m=645.8 κ_c=12.2  (11s)
+  n50: SKIP None
+
+======================================================================
+H3' STATISTIK
+======================================================================
+
+p-Patienten Δσ_c (main_end − ctrl): n=34
+  mean=-0.0201s  median=+0.0000s  SD=0.2813
+  Direction (Δ>0?): 8/34
+  Wilcoxon W=77.0, p=0.7112;  Cohen's paired d=-0.071
+
+n-Patienten Δσ_c (main_end − ctrl): n=21  [Negativkontrolle]
+  mean=+0.0460s  median=+0.0000s  SD=0.2083
+  Wilcoxon W=10.5, p=0.5534;  Cohen's d=0.221
+
+H3' (paired d ≥ 0.5 AND p < 0.01 für p-Gruppe): NEIN
+
+Gespeichert: /home/ffai/code/papers/sigmac_ecg_wavelet/resultate/h3_prime_results.json, total: 932s

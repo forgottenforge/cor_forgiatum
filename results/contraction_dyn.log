@@ -1,0 +1,112 @@
+Test C1: σ_dyn = D·γ contraction index on ltafdb, n_records=84
+  00: AF=2 SR=1 (13s)
+  01: AF=2 SR=1 (10s)
+  03: AF=3 SR=2 (14s)
+  05: EXCL (no_episodes)
+  06: AF=3 SR=3 (14s)
+  07: AF=3 SR=3 (13s)
+  08: EXCL (no_episodes)
+  10: AF=1 SR=3 (10s)
+  100: AF=2 SR=2 (11s)
+  101: AF=3 SR=2 (13s)
+  102: AF=1 SR=2 (10s)
+  103: EXCL (no_episodes)
+  104: AF=2 SR=3 (11s)
+  105: AF=1 SR=2 (9s)
+  11: EXCL (no_episodes)
+  110: AF=2 SR=3 (13s)
+  111: AF=3 SR=3 (13s)
+  112: AF=2 SR=3 (14s)
+  113: AF=1 SR=3 (11s)
+  114: AF=1 SR=3 (10s)
+  115: AF=3 SR=3 (14s)
+  116: AF=1 SR=3 (11s)
+  117: AF=3 SR=1 (10s)
+  118: AF=1 SR=3 (10s)
+  119: AF=3 SR=3 (14s)
+  12: EXCL (no_episodes)
+  120: EXCL (no_episodes)
+  121: AF=1 SR=3 (13s)
+  122: AF=2 SR=1 (11s)
+  13: EXCL (no_episodes)
+  15: EXCL (no_episodes)
+  16: EXCL (no_episodes)
+  17: EXCL (no_episodes)
+  18: EXCL (no_episodes)
+  19: EXCL (no_episodes)
+  20: EXCL (no_episodes)
+  200: EXCL (no_episodes)
+  201: EXCL (no_episodes)
+  202: EXCL (no_episodes)
+  203: EXCL (no_episodes)
+  204: EXCL (no_episodes)
+  205: EXCL (no_episodes)
+  206: EXCL (no_episodes)
+  207: EXCL (no_episodes)
+  208: EXCL (no_episodes)
+  21: EXCL (no_episodes)
+  22: EXCL (no_episodes)
+  23: AF=3 SR=3 (14s)
+  24: EXCL (no_episodes)
+  25: EXCL (no_episodes)
+  26: AF=3 SR=2 (12s)
+  28: AF=3 SR=3 (15s)
+  30: EXCL (no_episodes)
+  32: EXCL (no_episodes)
+  33: EXCL (no_episodes)
+  34: EXCL (no_episodes)
+  35: AF=2 SR=3 (12s)
+  37: EXCL (no_episodes)
+  38: AF=1 SR=3 (11s)
+  39: AF=3 SR=2 (12s)
+  42: AF=3 SR=2 (13s)
+  43: EXCL (no_episodes)
+  44: EXCL (no_episodes)
+  45: AF=2 SR=1 (15s)
+  47: EXCL (no_episodes)
+  48: EXCL (no_episodes)
+  49: EXCL (no_episodes)
+  51: AF=2 SR=2 (12s)
+  53: EXCL (no_episodes)
+  54: EXCL (no_episodes)
+  55: AF=2 SR=3 (12s)
+  56: AF=1 SR=0 (10s)
+  58: AF=2 SR=1 (12s)
+  60: EXCL (no_episodes)
+  62: EXCL (no_episodes)
+  64: EXCL (no_episodes)
+  65: EXCL (no_episodes)
+  68: EXCL (no_episodes)
+  69: EXCL (no_episodes)
+  70: EXCL (no_episodes)
+  71: EXCL (no_episodes)
+  72: AF=3 SR=2 (12s)
+  74: EXCL (no_episodes)
+  75: EXCL (no_episodes)
+
+=== Within-subject paired tests (n=35) ===
+  σ_dyn (D·γ):  AF mean=0.5160  SR mean=0.5853  Δ=-0.0693  d=-1.353  W=18 p=1.473e-08  AF>SR: 4/35
+  D (fraction productive):  AF mean=0.5158  SR mean=0.5867  Δ=-0.0708  d=-1.341  W=17 p=1.205e-08  AF>SR: 4/35
+  γ (mean step contraction):  AF mean=1.0004  SR mean=0.9979  Δ=+0.0026  d=+0.268  W=193 p=0.04564  AF>SR: 23/35
+  log-var(step ratio):  AF mean=0.7086  SR mean=1.0154  Δ=-0.3067  d=-0.340  W=242 p=0.2383  AF>SR: 17/35
+  lag-1 autocorr(d):  AF mean=0.5298  SR mean=0.6279  Δ=-0.0982  d=-0.776  W=93 p=0.0001283  AF>SR: 9/35
+  σ_c (reference):  AF mean=0.4289  SR mean=0.5693  Δ=-0.1404  d=-0.602  W=106 p=0.003129  AF>SR: 10/35
+
+=== Segment-level AUC (n=159 segments) ===
+  σ_dyn                    AUC = 0.9068
+  D                        AUC = 0.9081
+  γ                        AUC = 0.5718
+  log_var                  AUC = 0.5612
+  |lag1_ac|                AUC = 0.7766
+  σ_c (sign-flipped)       AUC = 0.6786
+  RMSSD                    AUC = 0.6780
+  pNN50                    AUC = 0.9439
+  RR-Entropy               AUC = 0.9418
+
+=== Orthogonality of σ_dyn vs other metrics (Spearman ρ) ===
+  σ_dyn ↔ σ_c          ρ = +0.217  (p=0.00607)
+  σ_dyn ↔ RMSSD        ρ = -0.431  (p=1.44e-08)
+  σ_dyn ↔ pNN50        ρ = -0.791  (p=2.44e-35)
+  σ_dyn ↔ RR-Entropy   ρ = -0.792  (p=1.95e-35)
+
+Gespeichert: /home/ffai/code/papers/sigmac_ecg_wavelet/resultate/contraction_dyn_results.json, total: 579s

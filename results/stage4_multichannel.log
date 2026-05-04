@@ -1,0 +1,47 @@
+Stage 4a: Multi-channel σ_c-SS test
+Loaded 1300 segments
+  progress: 72/1300  rate=2.4/s ETA=514s
+  progress: 146/1300  rate=2.4/s ETA=476s
+  progress: 222/1300  rate=2.5/s ETA=439s
+  progress: 299/1300  rate=2.5/s ETA=404s
+  progress: 375/1300  rate=2.5/s ETA=375s
+  progress: 449/1300  rate=2.5/s ETA=345s
+  progress: 523/1300  rate=2.5/s ETA=316s
+  progress: 599/1300  rate=2.5/s ETA=284s
+  progress: 666/1300  rate=2.4/s ETA=260s
+  progress: 730/1300  rate=2.4/s ETA=237s
+  progress: 795/1300  rate=2.4/s ETA=212s
+  progress: 860/1300  rate=2.4/s ETA=186s
+  progress: 926/1300  rate=2.3/s ETA=160s
+  progress: 991/1300  rate=2.3/s ETA=133s
+  progress: 1058/1300  rate=2.3/s ETA=105s
+  progress: 1122/1300  rate=2.3/s ETA=77s
+  progress: 1184/1300  rate=2.3/s ETA=51s
+  progress: 1247/1300  rate=2.3/s ETA=23s
+  progress: 1300/1300  rate=2.3/s ETA=0s
+
+Valid: 1300/1300  (569s)
+With channel 1: 1049/1300
+
+AFL: 61, SR: 518
+
+================================================================================
+AFL vs SR pool AUC per channel option
+================================================================================
+Option                            AUC   n_AFL    n_SR
+------------------------------------------------------------
+  Channel 0 only (default)        0.780      61     518
+  Channel 1 only                  0.662      61     423
+  max(ch0, ch1)                   0.818      61     423
+  min(ch0, ch1) — pick shorter    0.664      61     423
+  mean(ch0, ch1)                  0.754      61     423
+
+================================================================================
+AUC per DB (channel 0 vs channel 1)
+================================================================================
+  afdb      Channel 0   AUC=0.792  (n_AFL=56, n_SR=292)
+  afdb      Channel 1   AUC=0.627  (n_AFL=56, n_SR=269)
+  mitdb     Channel 0   AUC=0.900  (n_AFL=5, n_SR=7)
+  mitdb     Channel 1   AUC=0.650  (n_AFL=5, n_SR=6)
+
+Gespeichert: /home/ffai/code/papers/sigmac_ecg_wavelet/resultate/stage4_multichannel.json

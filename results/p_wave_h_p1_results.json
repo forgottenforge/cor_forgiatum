@@ -1,0 +1,643 @@
+{
+  "results": [
+    {
+      "id": "00",
+      "excluded": false,
+      "n_AF": 2,
+      "n_SR": 1,
+      "sigma_c_AF": 0.11418833308473382,
+      "sigma_c_SR": 0.050072644870243765,
+      "kappa_AF": 416.9989790035661,
+      "kappa_SR": 36.59178648300713,
+      "delta_sigma_c": 0.06411568821449005
+    },
+    {
+      "id": "01",
+      "excluded": false,
+      "n_AF": 2,
+      "n_SR": 1,
+      "sigma_c_AF": 0.10858072753296286,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 3832.1194371970696,
+      "kappa_SR": 2094.3414218728326,
+      "delta_sigma_c": -0.011865475448545229
+    },
+    {
+      "id": "03",
+      "excluded": false,
+      "n_AF": 3,
+      "n_SR": 2,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 158063.84353955925,
+      "kappa_SR": 30664.252656655874,
+      "delta_sigma_c": 0.0
+    },
+    {
+      "id": "05",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "06",
+      "excluded": false,
+      "n_AF": 3,
+      "n_SR": 3,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 3639.007706425816,
+      "kappa_SR": 2054.765437261211,
+      "delta_sigma_c": 0.0
+    },
+    {
+      "id": "07",
+      "excluded": false,
+      "n_AF": 3,
+      "n_SR": 3,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 19621.890837779054,
+      "kappa_SR": 3725.1046441380972,
+      "delta_sigma_c": 0.0
+    },
+    {
+      "id": "08",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "10",
+      "excluded": false,
+      "n_AF": 1,
+      "n_SR": 3,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.1083639727512951,
+      "kappa_AF": 463.0807876918641,
+      "kappa_SR": 139.67016566150056,
+      "delta_sigma_c": 0.012082230230212987
+    },
+    {
+      "id": "100",
+      "excluded": false,
+      "n_AF": 2,
+      "n_SR": 2,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 2213.8814673359666,
+      "kappa_SR": 12766.522170471542,
+      "delta_sigma_c": 0.0
+    },
+    {
+      "id": "101",
+      "excluded": false,
+      "n_AF": 3,
+      "n_SR": 2,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 77310.92893957316,
+      "kappa_SR": 25959.631609824806,
+      "delta_sigma_c": 0.0
+    },
+    {
+      "id": "102",
+      "excluded": false,
+      "n_AF": 1,
+      "n_SR": 2,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 4631.849777316827,
+      "kappa_SR": 9408.251733549214,
+      "delta_sigma_c": 0.0
+    },
+    {
+      "id": "103",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "104",
+      "excluded": false,
+      "n_AF": 2,
+      "n_SR": 3,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 29176.948154917252,
+      "kappa_SR": 10169.536673877623,
+      "delta_sigma_c": 0.0
+    },
+    {
+      "id": "105",
+      "excluded": false,
+      "n_AF": 1,
+      "n_SR": 2,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 107911.52115240513,
+      "kappa_SR": 5066.134343396447,
+      "delta_sigma_c": 0.0
+    },
+    {
+      "id": "11",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "110",
+      "excluded": false,
+      "n_AF": 2,
+      "n_SR": 3,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 444118.9984999335,
+      "kappa_SR": 18000.8179056415,
+      "delta_sigma_c": 0.0
+    },
+    {
+      "id": "111",
+      "excluded": false,
+      "n_AF": 3,
+      "n_SR": 3,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 1881974.688686251,
+      "kappa_SR": 2121077.7637115424,
+      "delta_sigma_c": 0.0
+    },
+    {
+      "id": "112",
+      "excluded": false,
+      "n_AF": 2,
+      "n_SR": 3,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 143333.0176633733,
+      "kappa_SR": 71932.85038053569,
+      "delta_sigma_c": 0.0
+    },
+    {
+      "id": "113",
+      "excluded": false,
+      "n_AF": 1,
+      "n_SR": 3,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.1162742897169919,
+      "kappa_AF": 14715.65189480568,
+      "kappa_SR": 73769.92210978079,
+      "delta_sigma_c": 0.004171913264516186
+    },
+    {
+      "id": "114",
+      "excluded": false,
+      "n_AF": 1,
+      "n_SR": 3,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 454263.0228439767,
+      "kappa_SR": 286330.2573654389,
+      "delta_sigma_c": 0.0
+    },
+    {
+      "id": "115",
+      "excluded": false,
+      "n_AF": 3,
+      "n_SR": 3,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 1555446.1140737098,
+      "kappa_SR": 442749.45644626726,
+      "delta_sigma_c": 0.0
+    },
+    {
+      "id": "116",
+      "excluded": false,
+      "n_AF": 1,
+      "n_SR": 3,
+      "sigma_c_AF": 0.10793046318795955,
+      "sigma_c_SR": 0.11253588601581126,
+      "kappa_AF": 1975.7787937699254,
+      "kappa_SR": 13247.99242235597,
+      "delta_sigma_c": -0.004605422827851702
+    },
+    {
+      "id": "117",
+      "excluded": false,
+      "n_AF": 3,
+      "n_SR": 1,
+      "sigma_c_AF": 0.11253588601581127,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 749738.5212170356,
+      "kappa_SR": 163847.6591288546,
+      "delta_sigma_c": -0.007910316965696815
+    },
+    {
+      "id": "118",
+      "excluded": false,
+      "n_AF": 1,
+      "n_SR": 3,
+      "sigma_c_AF": 0.10793046318795955,
+      "sigma_c_SR": 0.10462556905011444,
+      "kappa_AF": 72512.84956513978,
+      "kappa_SR": 74836.67262037926,
+      "delta_sigma_c": 0.003304894137845113
+    },
+    {
+      "id": "119",
+      "excluded": false,
+      "n_AF": 3,
+      "n_SR": 3,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.09410187149960902,
+      "kappa_AF": 471485.85743066756,
+      "kappa_SR": 41097.124480332575,
+      "delta_sigma_c": 0.02634433148189906
+    },
+    {
+      "id": "12",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "120",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "121",
+      "excluded": false,
+      "n_AF": 1,
+      "n_SR": 3,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 7945.158682269306,
+      "kappa_SR": 7780.217868968933,
+      "delta_sigma_c": 0.0
+    },
+    {
+      "id": "122",
+      "excluded": false,
+      "n_AF": 2,
+      "n_SR": 1,
+      "sigma_c_AF": 0.10858072753296286,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 12509.429745015022,
+      "kappa_SR": 6961.7839137793035,
+      "delta_sigma_c": -0.011865475448545229
+    },
+    {
+      "id": "13",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "15",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "16",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "17",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "18",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "19",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "20",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "200",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "201",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "202",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "203",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "204",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "205",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "206",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "207",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "208",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "21",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "22",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "23",
+      "excluded": false,
+      "n_AF": 3,
+      "n_SR": 3,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.1083639727512951,
+      "kappa_AF": 7238.1585959259855,
+      "kappa_SR": 2981.362786551003,
+      "delta_sigma_c": 0.012082230230212987
+    },
+    {
+      "id": "24",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "25",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "26",
+      "excluded": false,
+      "n_AF": 3,
+      "n_SR": 2,
+      "sigma_c_AF": 0.10419205948677891,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 537.2595259772357,
+      "kappa_SR": 2116.160856592828,
+      "delta_sigma_c": -0.016254143494729173
+    },
+    {
+      "id": "28",
+      "excluded": false,
+      "n_AF": 3,
+      "n_SR": 3,
+      "sigma_c_AF": 0.10793046318795955,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 113657.17266521014,
+      "kappa_SR": 7076.716272977141,
+      "delta_sigma_c": -0.01251573979354853
+    },
+    {
+      "id": "30",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "32",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "33",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "34",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "35",
+      "excluded": false,
+      "n_AF": 2,
+      "n_SR": 3,
+      "sigma_c_AF": 0.11418833308473382,
+      "sigma_c_SR": 0.0949238440182641,
+      "kappa_AF": 18512.156226145773,
+      "kappa_SR": 187.4613666712071,
+      "delta_sigma_c": 0.019264489066469714
+    },
+    {
+      "id": "37",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "38",
+      "excluded": false,
+      "n_AF": 1,
+      "n_SR": 3,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.09410187149960902,
+      "kappa_AF": 47909.229830098935,
+      "kappa_SR": 3832.3071598119036,
+      "delta_sigma_c": 0.02634433148189906
+    },
+    {
+      "id": "39",
+      "excluded": false,
+      "n_AF": 3,
+      "n_SR": 2,
+      "sigma_c_AF": 0.10045365578559827,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 53347.009698644244,
+      "kappa_SR": 31099.064324428058,
+      "delta_sigma_c": -0.019992547195909816
+    },
+    {
+      "id": "42",
+      "excluded": false,
+      "n_AF": 3,
+      "n_SR": 2,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 67411.8585050016,
+      "kappa_SR": 13512.799661100507,
+      "delta_sigma_c": 0.0
+    },
+    {
+      "id": "43",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "44",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "45",
+      "excluded": false,
+      "n_AF": 2,
+      "n_SR": 1,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 3202.392111404562,
+      "kappa_SR": 153.95720625772148,
+      "delta_sigma_c": 0.0
+    },
+    {
+      "id": "47",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "48",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "49",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "51",
+      "excluded": false,
+      "n_AF": 2,
+      "n_SR": 2,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 1258.5204614267618,
+      "kappa_SR": 428.0034287775693,
+      "delta_sigma_c": 0.0
+    },
+    {
+      "id": "53",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "54",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "55",
+      "excluded": false,
+      "n_AF": 2,
+      "n_SR": 3,
+      "sigma_c_AF": 0.10858072753296286,
+      "sigma_c_SR": 0.11210237645247573,
+      "kappa_AF": 30243.03735683138,
+      "kappa_SR": 8368.70865194775,
+      "delta_sigma_c": -0.003521648919512871
+    },
+    {
+      "id": "56",
+      "excluded": true,
+      "reason": "no_valid_segments"
+    },
+    {
+      "id": "58",
+      "excluded": false,
+      "n_AF": 2,
+      "n_SR": 1,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 9170.382791307968,
+      "kappa_SR": 4254.467728404291,
+      "delta_sigma_c": 0.0
+    },
+    {
+      "id": "60",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "62",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "64",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "65",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "68",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "69",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "70",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "71",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "72",
+      "excluded": false,
+      "n_AF": 3,
+      "n_SR": 2,
+      "sigma_c_AF": 0.12044620298150809,
+      "sigma_c_SR": 0.12044620298150809,
+      "kappa_AF": 14568.600303305138,
+      "kappa_SR": 100470.09974454594,
+      "delta_sigma_c": 0.0
+    },
+    {
+      "id": "74",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    },
+    {
+      "id": "75",
+      "excluded": true,
+      "reason": "no_eligible_episodes"
+    }
+  ],
+  "summary": {
+    "n_valid": 35,
+    "mean_delta_s": 0.0022622668003773085,
+    "sd_delta_s": 0.01456169382136591,
+    "wilcoxon_p": 0.6049138663321312,
+    "cohens_d": 0.15535739372970173,
+    "n_pos": 8,
+    "n": 35
+  }
+}

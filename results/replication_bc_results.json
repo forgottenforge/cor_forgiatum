@@ -1,0 +1,91 @@
+{
+  "summary": {
+    "O5": {
+      "n": 0,
+      "insufficient": true
+    },
+    "O11": {
+      "n": 0,
+      "insufficient": true
+    },
+    "O13": {
+      "n": 2,
+      "insufficient": true
+    },
+    "O20": {
+      "n": 2,
+      "insufficient": true
+    }
+  },
+  "per_record": [
+    {
+      "id": "201",
+      "excluded": false,
+      "n_AF_seg": 3,
+      "n_SR_seg": 5,
+      "obs": {
+        "O13": {
+          "sigma_c_AF": 8.0,
+          "sigma_c_SR": 8.0,
+          "kappa_AF": 4.013412282422906,
+          "kappa_SR": 2.163283761492265,
+          "delta": 0.0
+        },
+        "O20": {
+          "sigma_c_AF": 3.6666666666666665,
+          "sigma_c_SR": 4.0,
+          "kappa_AF": 4.224317674606673,
+          "kappa_SR": 1.8725080883293128,
+          "delta": -0.3333333333333335
+        }
+      }
+    },
+    {
+      "id": "203",
+      "excluded": true,
+      "reason": "AF=5 SR=0"
+    },
+    {
+      "id": "210",
+      "excluded": true,
+      "reason": "AF=5 SR=0"
+    },
+    {
+      "id": "217",
+      "excluded": true,
+      "reason": "AF=1 SR=0"
+    },
+    {
+      "id": "219",
+      "excluded": false,
+      "n_AF_seg": 5,
+      "n_SR_seg": 4,
+      "obs": {
+        "O13": {
+          "sigma_c_AF": 16.0,
+          "sigma_c_SR": 16.0,
+          "kappa_AF": 5.058047781959286,
+          "kappa_SR": 5.202504542599186,
+          "delta": 0.0
+        },
+        "O20": {
+          "sigma_c_AF": 4.0,
+          "sigma_c_SR": 3.75,
+          "kappa_AF": 1.339193030061756,
+          "kappa_SR": 2.883415044248366,
+          "delta": 0.25
+        }
+      }
+    },
+    {
+      "id": "221",
+      "excluded": true,
+      "reason": "AF=5 SR=0"
+    },
+    {
+      "id": "222",
+      "excluded": true,
+      "reason": "AF=0 SR=3"
+    }
+  ]
+}
